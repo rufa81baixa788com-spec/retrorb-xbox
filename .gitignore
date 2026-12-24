@@ -1,0 +1,15 @@
+# Binários pesados e pacotes de Release ficam em GitHub Releases (nunca no Git)
+release-assets/
+_tmp_pkg/
+*.zip
+*.msix
+*.appx
+*.cer
+*.mp4
+
+# Sistema operacional / Editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
