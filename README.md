@@ -7,7 +7,7 @@ Launcher moderno de clássicos para **Xbox Series S | X (UWP x64 / Dev Mode)** c
 
 [![Versão](https://img.shields.io/badge/vers%C3%A3o-v0.1.3--alpha-F68742?style=for-the-badge)](../../releases)
 [![Plataforma](https://img.shields.io/badge/Xbox-Series%20S%20%7C%20X%20(Dev%20Mode)-107C10?style=for-the-badge&logo=xbox&logoColor=white)](docs/INSTALACAO.md)
-[![Arquitetura](https://img.shields.io/badge/UWP-x64%20%7C%20D3D11%20Libretro-35A6AA?style=for-the-badge)](docs/DIFERENCAS_XBOX_VS_DESKTOP.md)
+[![Arquitetura](https://img.shields.io/badge/UWP-x64%20%7C%20D3D11%20Libretro-35A6AA?style=for-the-badge)](#principais-recursos)
 
 > **Aviso:** Aplicativo em estado inicial (`v0.1.3-alpha`) destinado a testes em **Xbox Dev Mode**. Mais atualizações e melhorias estão em desenvolvimento.
 
@@ -50,7 +50,7 @@ Todos os pacotes oficiais estão disponíveis na aba **[Releases](../../releases
 
 | Arquivo | Descrição |
 | :--- | :--- |
-| **`Retrorb-Xbox-v0.1.3-DevMode.zip`** | Pacote completo de instalação no Xbox (`RetrorbXbox_x64.msix`, dependência `Microsoft.UI.Xaml.2.8.appx`, certificado `RetrorbDev.cer`, `SHA256SUMS.txt` e guias). |
+| **`Retrorb-Xbox-v0.1.3-DevMode.zip`** | Pacote completo de instalação no Xbox (`00 - ASSISTA PRIMEIRO - TUTORIAL E DEMONSTRACAO NO XBOX.mp4`, `RetrorbXbox_x64.msix`, dependência `Microsoft.UI.Xaml.2.8.appx`, `RetrorbDev.cer`, `LEIA-ME-INSTALACAO.txt` e `SHA256SUMS.txt`). |
 | **`Retrorb-Fontes-YAML-v0.1.3.zip`** | Pacote opcional com arquivos `.yaml` prontos (`edgeemu.yaml`, `romspure-flaresolverr.yaml`) para importar na aba **Fontes**. |
 | **`Retrorb-Xbox-v0.1.3-Showcase-1080p60.mp4`** | Vídeo de demonstração oficial em `1080p60` ensinando as principais mecânicas no Xbox. |
 
@@ -80,15 +80,11 @@ Todos os pacotes oficiais estão disponíveis na aba **[Releases](../../releases
 | **`X`** | Ação secundária contextual (ex.: *Mods & Configs*) |
 | **`View` + `Menu`** | Abre o **Menu Rápido / Pausa** dentro do jogo (*Save States 0–3*, idioma, disco, sair) |
 
-> Documentação completa das 3 camadas de foco e controles em [docs/CONTROLES.md](docs/CONTROLES.md).
-
 ---
 
 ## Documentação Técnica & Integridade
 
 - [Guia de Instalação no Xbox Dev Mode](docs/INSTALACAO.md)
-- [Mapeamento Completo de Controles e Foco](docs/CONTROLES.md)
-- [Arquitetura e Diferenças: Xbox (UWP) vs. Desktop](docs/DIFERENCAS_XBOX_VS_DESKTOP.md)
 - [Checksums SHA-256 oficiais (`SHA256SUMS.txt`)](SHA256SUMS.txt)
 
 ---
